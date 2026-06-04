@@ -1,0 +1,44 @@
+{
+  "tecnicos": [
+    {
+      "id": "2",
+      "nombre": "jafet tecnico",
+      "especialidad": "Hardware"
+    },
+    {
+      "id": "3",
+      "nombre": "breiner tecnico",
+      "especialidad": "Software"
+    }
+  ],
+  "tickets": [
+    {
+      "nombre": "base de datos caida",
+      "tipo": "incidente",
+      "descripcion": "ingresar a la oficina de base de datos para solucionar los errores de conexion ",
+      "tecnicoId": "3",
+      "estado": "Solucionado",
+      "clienteId": "4",
+      "id": "YYMqbL3NPx4"
+    },
+    {
+      "nombre": "se apaga mi portatil ",
+      "tipo": "soporte",
+      "descripcion": "se apag",
+      "tecnicoId": null,
+      "estado": "Abierto",
+      "clienteId": "4",
+      "id": "1JcV3-gzDpo"
+    },
+    {
+      "nombre": "no sabe que hacer ",
+      "tipo": "incidente",
+      "descripcion": "el oscar es cule bruto ",
+      "tecnicoId": "3",
+      "estado": "En proceso",
+      "clienteId": "4",
+      "id": "6sSso9amBUc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "ticket-sistema",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx -y live-server --port=3000",
+    "auth": "json-server --watch data/auth-db.json --port 3001",
+    "data": "json-server --watch data/data-db.json --port 3002"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.16.1",
+    "json-server": "^1.0.0-beta.15"
+  }
+}

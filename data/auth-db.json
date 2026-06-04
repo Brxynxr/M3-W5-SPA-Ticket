@@ -1,0 +1,47 @@
+{
+  "roles": [
+    {
+      "id": "1",
+      "nombre": "admin"
+    },
+    {
+      "id": "2",
+      "nombre": "tecnico"
+    },
+    {
+      "id": "3",
+      "nombre": "cliente"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "nombre": "Joseph Admin",
+      "username": "admin",
+      "password": "123",
+      "rolId": "1"
+    },
+    {
+      "id": "2",
+      "nombre": "jafet tecnico",
+      "username": "tecnico1",
+      "password": "123",
+      "rolId": "2"
+    },
+    {
+      "id": "3",
+      "nombre": "breyner tecnico",
+      "username": "tecnico2",
+      "password": "123",
+      "rolId": "2"
+    },
+    {
+      "id": "4",
+      "nombre": "jose cliente",
+      "username": "cliente1",
+      "password": "123",
+      "rolId": "3"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
